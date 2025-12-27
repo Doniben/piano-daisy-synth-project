@@ -75,6 +75,7 @@ Este proyecto consiste en construir un sistema de audio completo que incluye:
 11. **[11-APP-IPAD.md](./11-APP-IPAD.md)** - Aplicación de control para iPad
 12. **[12-ENSAMBLAJE-FINAL.md](./12-ENSAMBLAJE-FINAL.md)** - Integración de todos los componentes
 13. **[13-TROUBLESHOOTING.md](./13-TROUBLESHOOTING.md)** - Solución de problemas comunes
+14. **[14-ALTERNATIVA-DONNER-DDP80.md](./14-ALTERNATIVA-DONNER-DDP80.md)** - ⭐ Modificar un piano Donner DDP-80
 
 ## Especificaciones Técnicas
 
